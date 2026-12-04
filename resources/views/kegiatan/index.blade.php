@@ -775,6 +775,29 @@ width:100%;
 grid-template-columns:1fr;
 }
 }
+
+@media(max-width:360px){
+body{
+padding:8px;
+}
+.sidebar{
+padding:12px;
+}
+.main{
+padding:12px;
+}
+.header{
+flex-direction:column;
+align-items:flex-start;
+gap:12px;
+}
+.search-wrap{
+width:100%;
+}
+.stats .card{
+padding:12px;
+}
+}
 </style>
 </head>
 

@@ -52,6 +52,7 @@ class KegiatanController extends Controller
     {
         Kegiatan::create([
             'nama_kegiatan' => $request->nama_kegiatan,
+            'deskripsi' => $request->deskripsi,
             'tanggal' => $request->tanggal,
             'waktu' => $request->waktu,
             'lokasi' => $request->lokasi,
@@ -81,6 +82,7 @@ class KegiatanController extends Controller
 
         $kegiatan->update([
             'nama_kegiatan' => $request->nama_kegiatan,
+            'deskripsi' => $request->deskripsi,
             'tanggal' => $request->tanggal,
             'waktu' => $request->waktu,
             'lokasi' => $request->lokasi,

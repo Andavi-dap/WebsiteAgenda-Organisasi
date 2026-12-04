@@ -39,6 +39,10 @@
             <input id="nama_kegiatan" name="nama_kegiatan" type="text" value="{{ old('nama_kegiatan', $data->nama_kegiatan) }}" required>
             @error('nama_kegiatan')<p class="error">{{ $message }}</p>@enderror
 
+            <label for="deskripsi">Deskripsi Kegiatan</label>
+            <textarea id="deskripsi" name="deskripsi" style="width:100%; min-height:80px; padding:9px 12px; border:1px solid #cbd5e1; border-radius:6px; font:inherit; resize:vertical;">{{ old('deskripsi', $data->deskripsi) }}</textarea>
+            @error('deskripsi')<p class="error">{{ $message }}</p>@enderror
+
             <label for="tanggal">Tanggal</label>
             <input id="tanggal" name="tanggal" type="date" value="{{ old('tanggal', date('Y-m-d', strtotime($data->tanggal))) }}" required>
             @error('tanggal')<p class="error">{{ $message }}</p>@enderror

@@ -166,4 +166,18 @@ class PhaseOneTest extends TestCase
         $response = $this->get('/kalender?bulan=15&tahun=abc');
         $response->assertSessionHasErrors(['bulan', 'tahun']);
     }
+
+    public function test_fr13_and_fr14_views_render_search_and_filters(): void
+    {
+        $this->asMember();
+
+        $this->get('/semua-kegiatan')
+            ->assertOk()
+            ->assertSee('searchInput')
+            ->assertSee('Cari kegiatan');
+
+        $this->get('/')
+            ->assertOk()
+            ->assertSee('search');
+    }
 }

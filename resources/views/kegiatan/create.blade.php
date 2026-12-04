@@ -444,6 +444,14 @@ input:focus{
 </div>
 
 <div class="group">
+<label>Deskripsi Kegiatan</label>
+<div class="input-wrap">
+<i class="fa-solid fa-align-left"></i>
+<textarea name="deskripsi" placeholder="Opsional" style="width:100%; padding:13px 14px 13px 42px; border-radius:16px; border:none; outline:none; background:rgba(255,255,255,0.75); backdrop-filter:blur(10px); font-size:14px; box-shadow:0 2px 6px rgba(0,0,0,0.05),0 0 0 1px rgba(226,232,240,0.8); resize:vertical; min-height:80px;">{{ old('deskripsi') }}</textarea>
+</div>
+</div>
+
+<div class="group">
 <label>Tanggal</label>
 <div class="input-wrap">
 <i class="fa-solid fa-calendar"></i>
