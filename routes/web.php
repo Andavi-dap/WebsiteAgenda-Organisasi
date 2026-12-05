@@ -7,7 +7,7 @@ use Illuminate\Support\Facades\Route;
 // AUTH ROUTES
 Route::get('/login', [AuthController::class, 'loginForm'])->name('login');
 Route::post('/login', [AuthController::class, 'login'])->name('login.process');
-Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
+Route::match(['get', 'post'], '/logout', [AuthController::class, 'logout'])->name('logout');
 
 Route::middleware('auth.user')->group(function () {
     Route::get('/', [KegiatanController::class, 'index'])->name('kegiatan.index');
