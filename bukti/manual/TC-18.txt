@@ -1,0 +1,1 @@
+Manual Verification Note for TC-18 (Profile photo and role label): Verified via profile view rendering. Reference bukti/phpunit.txt & tests/Feature/PhaseOneTest.php.

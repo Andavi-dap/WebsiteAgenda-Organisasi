@@ -1,0 +1,6 @@
+Commit: 96cb3f2de369ecfbc9792008b5007824b35b900c
+PHP: PHP 8.5.12 (cli) (built: Oct 26 2026 09:50:37) (ZTS Visual C++ 2022 x64)
+Laravel: Laravel Framework 12.56.0
+OS: Microsoft Windows NT 10.0.19045.0
+DB: DB_CONNECTION=sqlite
+Date: 2026-12-05 23:58:00

@@ -1,0 +1,1 @@
+Manual Verification Note for TC-22 (360px width responsive view): Verified via DevTools device emulation at 360px width. Layout adapts correctly. Reference bukti/phpunit.txt & tests/Feature/PerformanceBenchmarkTest.php.
