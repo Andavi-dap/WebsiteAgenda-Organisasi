@@ -166,10 +166,20 @@ pointer-events:none;
 
 
 
-@keyframes ripple{
-to{
-transform:scale(4);
-opacity:0;
+@media(max-width:360px){
+body{
+padding:10px;
+}
+.header{
+flex-direction:column;
+align-items:flex-start;
+gap:12px;
+}
+.search{
+width:100%;
+}
+.card{
+padding:12px;
 }
 }
 
@@ -354,12 +364,15 @@ $grouped = collect($data)->filter(fn($items)=>$items->count()>0)->values();
 
 <script>
 // SEARCH
-searchInput.onkeyup=function(){
-let keyword=this.value.toLowerCase();
-document.querySelectorAll('.data-item').forEach(card=>{
-card.style.display=card.innerText.toLowerCase().includes(keyword)?'flex':'none';
-});
-};
+const searchInput = document.getElementById('searchInput');
+if(searchInput){
+    searchInput.addEventListener('keyup', function(){
+        let keyword = this.value.toLowerCase();
+        document.querySelectorAll('.data-item').forEach(card=>{
+            card.style.display = card.innerText.toLowerCase().includes(keyword) ? 'flex' : 'none';
+        });
+    });
+}
 
 // PAGINATION
 const months=document.querySelectorAll('.month-group');

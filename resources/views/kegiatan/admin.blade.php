@@ -469,11 +469,13 @@ body{flex-direction:column;}
 .stats{grid-template-columns:1fr;}
 }
 
-@media(max-width:560px){
-.row{align-items:flex-start;flex-direction:column;}
-.activity-actions{width:100%;align-items:flex-start;flex-direction:row;flex-wrap:wrap;}
-.profile-box{padding:7px 10px;}
-.profile-box img{width:36px;height:36px;}
+@media(max-width:360px){
+body{padding:8px;}
+.sidebar{padding:12px;}
+.main{padding:12px;}
+.stats{grid-template-columns:1fr;}
+.activity-actions{flex-direction:column;width:100%;}
+.activity-actions a, .activity-actions button{width:100%;text-align:center;}
 }
 </style>
 </head>
@@ -557,7 +559,10 @@ body{flex-direction:column;}
                 </div>
                 <div id="dropdown" class="dropdown">
                     <a href="{{ route('profile.view') }}">Lihat Profil</a>
-                    <a href="{{ route('logout') }}">Logout</a>
+                    <form action="{{ route('logout') }}" method="POST" style="display:inline;">
+                        @csrf
+                        <button type="submit" style="background:none; border:none; color:inherit; cursor:pointer; font:inherit; padding:0;">Logout</button>
+                    </form>
                 </div>
             </div>
         </div>

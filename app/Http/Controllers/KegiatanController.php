@@ -52,6 +52,7 @@ class KegiatanController extends Controller
     {
         Kegiatan::create([
             'nama_kegiatan' => $request->nama_kegiatan,
+            'deskripsi' => $request->deskripsi,
             'tanggal' => $request->tanggal,
             'waktu' => $request->waktu,
             'lokasi' => $request->lokasi,
@@ -81,6 +82,7 @@ class KegiatanController extends Controller
 
         $kegiatan->update([
             'nama_kegiatan' => $request->nama_kegiatan,
+            'deskripsi' => $request->deskripsi,
             'tanggal' => $request->tanggal,
             'waktu' => $request->waktu,
             'lokasi' => $request->lokasi,
@@ -108,6 +110,11 @@ class KegiatanController extends Controller
 
     public function kalender(Request $request)
     {
+        $request->validate([
+            'bulan' => 'nullable|integer|between:1,12',
+            'tahun' => 'nullable|integer|between:2000,2100',
+        ]);
+
         $bulan = $request->bulan ?? date('m');
         $tahun = $request->tahun ?? date('Y');
 

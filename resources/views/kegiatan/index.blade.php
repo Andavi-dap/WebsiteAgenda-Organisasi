@@ -775,6 +775,29 @@ width:100%;
 grid-template-columns:1fr;
 }
 }
+
+@media(max-width:360px){
+body{
+padding:8px;
+}
+.sidebar{
+padding:12px;
+}
+.main{
+padding:12px;
+}
+.header{
+flex-direction:column;
+align-items:flex-start;
+gap:12px;
+}
+.search-wrap{
+width:100%;
+}
+.stats .card{
+padding:12px;
+}
+}
 </style>
 </head>
 
@@ -911,7 +934,10 @@ Tambah Agenda
 Peran: <strong style="color:{{ $isAdmin ? '#7c3aed' : '#2563eb' }}">{{ $isAdmin ? 'Admin' : 'Anggota' }}</strong>
 </div>
 <a href="{{ route('profile.view') }}">View Profile</a>
-<a href="/logout">Logout</a>
+<form action="{{ route('logout') }}" method="POST" style="display:inline;">
+    @csrf
+    <button type="submit" style="background:none; border:none; color:inherit; cursor:pointer; font:inherit; padding:0;">Logout</button>
+</form>
 </div>
 
 </div>

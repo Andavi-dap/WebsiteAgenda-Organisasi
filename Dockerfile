@@ -26,8 +26,9 @@ COPY . /var/www
 
 # Copy existing application directory permissions
 RUN chown -R www-data:www-data /var/www \
-    && find /var/www -type d -chmod=755 \
-    && find /var/www -type f -chmod=644
+    && find /var/www -type d -exec chmod 755 {} \; \
+    && find /var/www -type f -exec chmod 644 {} \; \
+    && chmod -R 775 /var/www/storage /var/www/bootstrap/cache
 
 # Change document root to public
 RUN sed -i -s 's/var\/www\/html/var\/www\/public/g' /etc/apache2/sites-available/000-default.conf

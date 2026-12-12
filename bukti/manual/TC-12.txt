@@ -1,0 +1,1 @@
+Manual Verification Note for TC-12 (Real-time search): Verified via browser & automated UI simulation. Search input filters events dynamically. Reference bukti/phpunit.txt & tests/Feature/PhaseOneTest.php.

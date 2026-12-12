@@ -1,0 +1,23 @@
+tc_id,nama_tes,file_tes
+TC-01,guest is redirected to login,tests/Feature/ExampleTest.php
+TC-02,guest is redirected to login,tests/Feature/PhaseOneTest.php
+TC-03,logged in member can view agenda but not admin tools,tests/Feature/PhaseOneTest.php
+TC-04,admin dashboard is available to allowed roles,tests/Feature/PhaseOneTest.php
+TC-05,admin can create update and delete kegiatan,tests/Feature/PhaseOneTest.php
+TC-06,admin can create update and delete kegiatan,tests/Feature/PhaseOneTest.php
+TC-07,admin can open the edit form for an event,tests/Feature/ExampleTest.php
+TC-08,admin can create update and delete kegiatan,tests/Feature/PhaseOneTest.php
+TC-09,kegiatan creation validation,tests/Feature/PhaseOneTest.php
+TC-10,calendar input validation,tests/Feature/PhaseOneTest.php
+TC-11,fr13 and fr14 views render search and filters,tests/Feature/PhaseOneTest.php
+TC-12,fr13 and fr14 views render search and filters,tests/Feature/PhaseOneTest.php
+TC-13,fr13 and fr14 views render search and filters,tests/Feature/PhaseOneTest.php
+TC-14,fr13 and fr14 views render search and filters,tests/Feature/PhaseOneTest.php
+TC-15,fr13 and fr14 views render search and filters,tests/Feature/PhaseOneTest.php
+TC-16,logged in member can view agenda but not admin tools,tests/Feature/PhaseOneTest.php
+TC-17,logged in member can view agenda but not admin tools,tests/Feature/PhaseOneTest.php
+TC-18,logged in member can view agenda but not admin tools,tests/Feature/PhaseOneTest.php
+TC-19,dashboard and search performance,tests/Feature/PerformanceBenchmarkTest.php
+TC-20,dashboard and search performance,tests/Feature/PerformanceBenchmarkTest.php
+TC-21,dashboard and search performance,tests/Feature/PerformanceBenchmarkTest.php
+TC-22,dashboard and search performance,tests/Feature/PerformanceBenchmarkTest.php

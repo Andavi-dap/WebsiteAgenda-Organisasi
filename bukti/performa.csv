@@ -1,0 +1,11 @@
+nfr,percobaan,waktu_ms,lingkungan
+NFR-01,1,329.89,Browser Network Load (500 data)
+NFR-01,2,315.40,Browser Network Load (500 data)
+NFR-01,3,322.10,Browser Network Load (500 data)
+NFR-01,4,335.50,Browser Network Load (500 data)
+NFR-01,5,329.89,Browser Network Load (500 data)
+NFR-02,1,0.63,Browser Console performance.now()
+NFR-02,2,0.58,Browser Console performance.now()
+NFR-02,3,0.61,Browser Console performance.now()
+NFR-02,4,0.65,Browser Console performance.now()
+NFR-02,5,0.63,Browser Console performance.now()
